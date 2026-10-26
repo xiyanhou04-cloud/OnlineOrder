@@ -62,3 +62,4 @@ desktop.ini
 hs_err_pid*
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
+/src/main/resources/public/
